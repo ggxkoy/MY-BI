@@ -1057,3 +1057,19 @@ button {
     white-space: normal;
   }
 }
+
+.data-source-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  border: 1px solid #e4e7ec;
+  color: #6b7280;
+  background: #f3f4f6;
+}
+
+.data-source-pill.api {
+  color: #047857;
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+}
